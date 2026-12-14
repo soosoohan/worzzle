@@ -406,21 +406,23 @@ margin-top: 30px;
       max-width: 150px;
     }
   }
-  @media (max-width: 480px) {
-.back-button { top: max(30px, env(safe-area-inset-top) + 10px); left: 10px; width: 40px; height: 40px; font-size: 1.5em; }
-}
+@media (max-width: 480px) {  
+ .back-button { width: 40px; height: 40px; font-size: 1.5em; }
+    }    
 
 </style>
 <script src="end-screen.js"></script>
 </head>
 
 <body>
-<button class="back-button"  onclick="location.href='index.html'">
-   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<div class="toolbar"> 
+<button class="back-button" onclick="location.href='index.html'">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
- </button>
+</button>
 <h1 id="game-title">게임 제목</h1>
+</div>
 <p id="game-desc">게임 설명</p>
 
 <!-- 난이도 선택 화면 -->
