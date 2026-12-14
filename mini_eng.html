@@ -43,11 +43,53 @@
     margin: 0;
     padding: 10px;
   }
-.back-button { position: fixed; top: max(48px, env(safe-area-inset-top) + 20px); left: 22px; width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold; 
+.toolbar {
+  position: relative;
+  margin: 0 auto;   
+  padding: 6px 15px;    
+  background: transparent;
+  border: none;
+  width: 100%;
+  max-width: 330px; /* 그리드 크기에 맞추기 */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  }
+
+.toolbar h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+   font-size: 2.5em;  
+    color: #EF0;
+    white-space: nowrap;
+}
+
+.back-button {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  max-width: 44px;
+  margin: 0;     
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8em;
+  font-weight: bold;
   background-color: #CFF9FF;
   color: #145454;
-  border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;z-index: 100;}
-.back-button:hover {
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+  .back-button:hover {
     background-color: #1baf8f;
     color: #fff;
 }
